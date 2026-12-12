@@ -27,6 +27,7 @@ while True:
         print(yui_hirasawa)
         print(ritsu_tainaka)
         print(tsumugi_kotobuki)
+        print(listchar[-1])
         
     elif choice == "2":
         exit = True
