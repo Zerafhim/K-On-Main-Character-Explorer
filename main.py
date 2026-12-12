@@ -8,7 +8,7 @@ class List:
         self.position = position
         
     def __str__(self):
-        return (f"Name: {self.name} | Age: {self.age} | Gender: {self.gender} | "
-                f"Height: {self.height} | Weight: {self.weight} | Position: {self.position}")
+        return (f" | Name: {self.name} | Age: {self.age} | Gender: {self.gender} | "
+                f"Height: {self.height} | Weight: {self.weight} | Position: {self.position} | ")
     
         
