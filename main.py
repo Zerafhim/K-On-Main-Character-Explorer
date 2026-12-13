@@ -64,9 +64,9 @@ def filter_character():
     for character in listchar:
         if character.position.lower() == selected_position.lower():
             print(character)
-            Found = True
+            found = True
             
-    if not Found:
+    if not found:
         print("character is not found")
 
 while True:
