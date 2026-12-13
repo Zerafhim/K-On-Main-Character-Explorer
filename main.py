@@ -1,14 +1,5 @@
 from characters import Character
 
-
-k_On = [
-    "Mio Akiyama",
-    "Yui Hirasawa",
-    "Ritsu Tainaka",
-    "Tsumugi Kotobuki",
-    "Azusa Nakano",
-]
-
 listchar = []
 mio_akiyama = Character("Mio Akiyama", 17, "Female", 160, 54, "Bassist", 
                          "bassist and songwritter in band HTT. her pesonality is intelligent and discipline but she is so shy and coward, althrough she is so cute ")
@@ -82,7 +73,9 @@ while True:
     choice = input("enter : ")
     
     if choice == "1":
-        print(k_On)
+        print(f"\n== Member Houkago Tea Time ==")
+        for character in listchar :
+            print(f" {character.name}")
             
     elif choice == "2":
         for i, character in enumerate(listchar, start=1):
