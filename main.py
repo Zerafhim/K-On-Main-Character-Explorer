@@ -28,7 +28,7 @@ def filter_character():
     print("3. Drummer")
     print("4. Keyboardist")
     
-    choice = input("enter positions : ")
+    choice = input("enter band positions : ")
     
     positions = {
         "1": "Guitarist",
@@ -40,7 +40,7 @@ def filter_character():
     selected_position = positions.get(choice)
 
     if selected_position is None :
-        print("invalid input")
+        print("positions you choice is not available")
         return
     
     print("\n===Selected Position===")
@@ -77,7 +77,7 @@ while True:
             print(f"{i}. {character.name} ")
             
         select_char = input ("enter 1-5: ")
-        if select_char.isdigit():
+        if select_char.isdigit() or int(select_char) >=1 and int(select_char) <=5:
             index = int(select_char) -1
             
             if 0 <= index < len(listchar):
