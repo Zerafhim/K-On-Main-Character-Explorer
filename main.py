@@ -12,11 +12,6 @@ tsumugi_kotobuki = Character("Tsumugi Kotobuki", 17, "Female", 157, 53, "Keyboar
 azusa_nakano = Character("Azusa Nakano", 16, "Female", 150, 46, "Guitarist", 
                          "youngest member in HTT also secondary guitarist , her personality is serious for training but she is softly")
 
-listchar.append(mio_akiyama)
-listchar.append(yui_hirasawa)
-listchar.append(ritsu_tainaka)
-listchar.append(tsumugi_kotobuki)
-listchar.append(azusa_nakano)
 
 listchar = [
     mio_akiyama,
@@ -27,7 +22,7 @@ listchar = [
 ]        
 
 def filter_character():
-    print("\n===Filtered characters===")
+    print("\n===Filtered Characters===")
     print("1. Guitarist")
     print('2. Bassist')
     print("3. Drummer")
@@ -86,7 +81,7 @@ while True:
             index = int(select_char) -1
             
             if 0 <= index < len(listchar):
-                print("\n===Character details===")
+                print("\n===Character Details===")
                 print(listchar[index])
             else:
                 print("character is not available")
@@ -99,7 +94,7 @@ while True:
             
     elif choice == "4":
         exit = input ("are u sure want to exit (y/n) (case insensitive) : ")
-        if exit == "y":
+        if exit.lower() == "y":
             print("thank you for enjoy with Houkago Tea Time")
             break
         else:

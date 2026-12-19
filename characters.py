@@ -18,4 +18,4 @@ class Character:
             f"Position: {self.position}\n"
             
             f"biography: {self.biography}\n"
-        )
+        )      
