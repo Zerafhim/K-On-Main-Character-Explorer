@@ -3,10 +3,10 @@
 2. Project Objectives — To know and introduce some Character K-ON in (HTT) .
 3. Features — view all Character, detail characters, filter characters by band position .
 4. OOP Concepts — - Classes and Objects.
-- Constructor (__init__).
-- Instance attributes (self).
-- Special method (__str__).
-5. Project Structure — K-On-Main-Character-Explorer/
+                  - Constructor (__init__).
+                  - Instance attributes (self).
+                  - Special method (__str__).
+5. Project Structure    — K-On-Main-Character-Explorer/
                         │
                         ├── .gitignore 
                         ├── README.md
